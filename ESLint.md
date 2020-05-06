@@ -1,0 +1,1 @@
+* Linting with ESLint: https://www.youtube.com/watch?v=clzTwZgMlqE
